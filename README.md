@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Bilawal 👋
 
-<!--
-**bilawalyousaf1/bilawalyousaf1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Junior Web Developer  
+🚀 Learning Full Stack (MERN Stack)  
+📍 Karachi, Pakistan  
 
-Here are some ideas to get you started:
+## Skills
+- HTML
+- CSS
+- JavaScript
+- Git & GitHub  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Goals
+- Become Full Stack Developer  
+- Build real-world projects  
+- Get a professional job in tech  
+
+## Contact
+- Email: bilawalkhan57777@gmail.com  
+- LinkedIn: https://www.linkedin.com/in/bilawal-yousaf-206a40385/
+
